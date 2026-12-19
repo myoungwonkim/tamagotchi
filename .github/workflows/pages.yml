@@ -45,7 +45,7 @@ jobs:
           # 루트 도메인을 «가치가 별로 없는 콘텐츠»로 본다.
           make_redirect "https://abysspet.nolsoopgames.com/" _site/abysspet/index.html
           make_redirect "https://abysspet.nolsoopgames.com/privacy.html" _site/abysspet/privacy.html
-          make_redirect "https://abysspet.nolsoopgames.com/terms-of-service.html" _site/abysspet/terms-of-service.html
+          make_redirect "https://nolsoopgames.com/abysspet-terms.html" _site/abysspet/terms-of-service.html
 
           if [ -d notion ]; then
             mkdir -p _site/notion
@@ -64,6 +64,7 @@ jobs:
           cp home/sudoku/privacy.html _site/sudoku/privacy.html
           cp home/terms.html _site/terms.html
           cp home/terms.html _site/terms-of-service.html
+          cp home/abysspet-terms.html _site/abysspet-terms.html
           cp home/robots.txt _site/robots.txt
           cp home/sitemap.xml _site/sitemap.xml
           cp home/pages.css _site/pages.css
